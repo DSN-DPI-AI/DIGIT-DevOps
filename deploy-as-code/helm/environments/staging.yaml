@@ -470,7 +470,7 @@ cert-manager:
   namespace: egov
 
 egov-custom-consumer:
-  erp-host: "https://citya.digit.org/"
+  erp-host: "https://kano.digit.org/"
 # <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
 # financials >>>>>>>>>>>>>>>>>>>>>>>>>>>>
@@ -530,7 +530,7 @@ collection-services:
   user-create-enabled: "true"
 
 collection-receipt-voucher-consumer:
-  citya-erp-host: "https://citya-uat.egovernments.org/"
+  kano-erp-host: "https://kano-uat.egovernments.org/"
   cityb-erp-host: "https://cityb-uat.egovernments.org/"
   cityc-erp-host: "https://cityc-uat.egovernments.org/"
   cityd-erp-host: "https://cityd-uat.egovernments.org/"
@@ -960,7 +960,7 @@ edcrTenants: |
   common.domain.name=staging.digit.org
   tenant.staging.digit.org=state
   client.id=staging
-  tenant.citya.staging.digit.org=citya
+  tenant.kano.staging.digit.org=kano
   tenant.cityb.staging.digit.org=cityb
   tenant.cityc.staging.digit.org=cityc
   tenant.cityd.staging.digit.org=cityd
@@ -969,7 +969,7 @@ edcrTenants: |
 
 # eGov-finance Tenants
 financeTenants: |
-  tenant.citya.digit.org=citya
+  tenant.kano.digit.org=kano
   tenant.cityb.digit.org=cityb
   location.user.role=Collection Operator
   collection.debitaccounthead.client.impl.class=org.egov.collection.integration.services.DebitAccountHeadDetailsServiceImpl
